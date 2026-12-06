@@ -1,0 +1,3 @@
+#Ignore platformio auto generated files.
+.pio
+.vscode
